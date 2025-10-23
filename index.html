@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <style>
+        body {
+            /* Real Instagram gradient background */
+            background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .a {
+            height: 400px;
+            width: 280px;
+            border: 2px solid black;
+            background-color: black;
+            border-radius: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        #w {
+            color: white;
+            font-style: italic;
+            margin-top: 30px;
+        }
+
+        .b {
+            margin-top: 80px;
+        }
+
+        input {
+            margin: 10px 0;
+            padding: 8px;
+            width: 200px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        h3 {
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .o {
+            background-color: #0095F6;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 16px;
+        }
+
+        .o a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .o:hover {
+            background-color: #0077cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="a">
+        <h1 id="w"><i>Instagram</i></h1>
+        <form class="b">
+            <table align="center">
+                <tr>
+                    <td><input type="text" placeholder="Enter your username"></td>
+                </tr>
+                <tr>
+                    <td><input type="password" placeholder="Enter your password"></td>
+                </tr>
+            </table>
+            <h3>Forgotten password?</h3>
+            <button class="o"><a href="https://www.instagram.com/" target="_blank">Login</a></button>
+        </form>
+    </div>
+</body>
+</html>
